@@ -22,9 +22,10 @@
         "types": [
             "vite/client",
             "chrome"
-        ],
+        ]
     },
     "include": [
-        "src"
+        "src",
+        "chrome-extension/src"
     ]
 }

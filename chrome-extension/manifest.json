@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "Browser Extension Manager",
+    "version": "1.0.0",
+    "description": "Manage your installed browser extensions.",
+    "permissions": [
+        "management"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "externally_connectable": {
+        "matches": [
+            "https://gabyortova.github.io/*"
+        ]
+    }
+}

@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "npm run typecheck && vite build",
+    "build:extension": "tsc -p tsconfig.extension.json && cp chrome-extension/dist/chrome-extension/src/background.js chrome-extension/background.js",
     "lint": "eslint .",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"

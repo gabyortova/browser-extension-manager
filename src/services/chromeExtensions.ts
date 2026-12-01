@@ -56,3 +56,21 @@ export function setExtensionEnabled(
         );
     });
 }
+
+export function mapChromeExtension(
+    extension: chrome.management.ExtensionInfo
+): BrowserExtension {
+    const icon = extension.icons
+        ?.slice()
+        .sort((a, b) => b.size - a.size)[0];
+
+    return {
+        id: extension.id,
+        name: extension.name,
+        description: extension.description,
+        version: extension.version,
+        logo: icon?.url ?? '',
+        isActive: extension.enabled,
+        mayDisable: extension.mayDisable
+    };
+}
