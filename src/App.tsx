@@ -1,12 +1,13 @@
 import { useState, useEffect } from 'react';
-import ExtensionsList from './extensionsList/ExtensionsList'
-import MainHeader from './mainHeader/MainHeader'
-import Footer from './Footer'
-import './App.scss'
+import type { Theme } from './types/extension';
+import ExtensionsList from './extensionsList/ExtensionsList';
+import MainHeader from './mainHeader/MainHeader';
+import Footer from './Footer';
+import './App.scss';
 
 function App() {
-  const [theme, setTheme] = useState(
-    localStorage.getItem('theme') || 'dark'
+  const [theme, setTheme] = useState<Theme>(
+    () => (localStorage.getItem('theme') as Theme) || 'dark'
   );
 
   useEffect(() => {
@@ -24,7 +25,7 @@ function App() {
       <ExtensionsList />
       <Footer />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

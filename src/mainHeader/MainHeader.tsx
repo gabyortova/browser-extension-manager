@@ -1,6 +1,12 @@
-import './MainHeader.scss'
+import type { Theme } from '../types/extension';
+import './MainHeader.scss';
 
-function MainHeader({ toggleTheme, theme }) {
+interface MainHeaderProps {
+    toggleTheme: () => void;
+    theme: Theme;
+}
+
+function MainHeader({ toggleTheme, theme }: MainHeaderProps) {
     const iconSvg = theme === 'dark' ? 'icon-sun.svg' : 'icon-moon.svg';
 
     const logo = theme === 'dark'
@@ -14,14 +20,18 @@ function MainHeader({ toggleTheme, theme }) {
                 alt="logo"
                 className="mainHeaderLogo"
             />
-            <button className='mainHeaderThemeBtn' onClick={toggleTheme}>
+
+            <button
+                className="mainHeaderThemeBtn"
+                onClick={toggleTheme}
+            >
                 <img
                     src={`${import.meta.env.BASE_URL}assets/images/${iconSvg}`}
                     alt={iconSvg}
                 />
             </button>
         </header>
-    )
+    );
 }
 
 export default MainHeader;
