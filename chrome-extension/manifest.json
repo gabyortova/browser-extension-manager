@@ -3,6 +3,7 @@
     "name": "Browser Extension Manager",
     "version": "1.0.0",
     "description": "Manage your installed browser extensions.",
+    "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwNZTEyK7RuK3qW9jnwSmQNaHBGX3yRcyRCUGtsOZdJFx2FxMKOVgt4JxEZ5h+uwpzQ9iqq8VbvfBHYVUqxb7L9ZcmU5WkkUNiJqnYN59f3sSILZ2QlJXD74BKijIhvI5Y+sScTRvny23gVCQ0UIYQNxLWTt6ChJ1Rd9AjiQLegj9MP6slANY43w10CkANS+0IFVf/jqunhktMZGi7v83zzzKu6HVIsLlr6q3+QVDHcNLOj3VnAJ8HDnDT/XFUipJ0S3tAs4uKPYMIHeRx38sBCWAsJwkORgF2smts+DDlmdG27mPDD7EHFaTKK/Jss/vR0vTmU5Biq2+ti70X8Ci+wIDAQAB",
     "permissions": [
         "management"
     ],
